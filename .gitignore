@@ -1,0 +1,22 @@
+# Maven
+target/
+*.class
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+
+# IDE - VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Playwright browsers cache
+playwright/
