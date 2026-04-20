@@ -7,10 +7,6 @@ Run both tags added mvn test -Dcucumber.filter.tags="@smoke and @login"
 To run with headed mode : mvn test -Dheadless=true 
 and specific tests with tags : mvn test -Dcucumber.filter.tags="@smoke" -Dheadless=true
 
-# Opening report after running tests
-open target/cucumber-report.html
-
-
 # Runner folder
 Added pom dependency Runner.java and Junit supported plugins 
 
